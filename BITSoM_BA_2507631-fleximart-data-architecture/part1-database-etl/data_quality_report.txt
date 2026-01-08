@@ -1,0 +1,14 @@
+DATA QUALITY REPORT
+===================
+
+Customers Records Loaded: 20
+Products Records Loaded: 20
+Sales Records Processed: 25
+
+Checks Performed:
+- Duplicate records removed
+- Missing emails handled
+- Missing prices handled
+- Missing stock handled
+- Mixed date formats standardized
+- Surrogate keys via AUTO_INCREMENT
